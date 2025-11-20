@@ -58,7 +58,7 @@ export const events: {place: string, type: eventsEnum, date: string, startDate: 
     {place: "Tala", type: eventsEnum.crusade, date: "27-28th", startDate: "2025-06-27", endDate: "2025-06-28", month: "June", year: "2025", poster: "/talameeting2025.jpg"},
     {place: "Kunyak", type: eventsEnum.crusade, date: "27-28th", startDate: "2025-06-27", endDate: "2025-06-28", month: "June", year: "2025", poster: "/kunyakmeeting2025.jpg"},
     {place: "Chepkinoyo", type: eventsEnum.crusade, date: "30-31st", startDate: "2025-05-30", endDate: "2025-05-31", month: "May", year: "2025", poster: "/chepkinoyomeeting2025.jpg"},
-    {place: "Mulot", type: eventsEnum.crusade, date: "11-13th", startDate: "2025-12-11", endDate: "2025-12-13", month: "December", year: "2025", poster: "/Mulot Crusade 2025.jpg"},
+    {place: "Mulot", type: eventsEnum.crusade, date: "11-13th", startDate: "2025-12-11", endDate: "2025-12-13", month: "December", year: "2025", poster: "/mulotcrusade2025.jpg"},
 ];
 
 export const loginImages = [
