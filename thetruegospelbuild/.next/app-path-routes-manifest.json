@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/connect/route": "/api/connect",
+  "/api/get-involved/route": "/api/get-involved",
+  "/api/get-prayer/route": "/api/get-prayer",
+  "/api/join-saturday/route": "/api/join-saturday",
+  "/api/plan-visit/route": "/api/plan-visit",
+  "/api/subscribe/route": "/api/subscribe",
+  "/favicon.ico/route": "/favicon.ico",
+  "/calendar/page": "/calendar",
+  "/contact/page": "/contact",
+  "/faqs/page": "/faqs",
+  "/locations/page": "/locations",
+  "/page": "/",
+  "/privacy-policy/page": "/privacy-policy",
+  "/staffandleaders/page": "/staffandleaders",
+  "/about/page": "/about",
+  "/tithes/page": "/tithes"
+}
