@@ -59,7 +59,7 @@ export default function HomePage() {
 
           <div className="lg:flex flex-col items-start justify-center hidden">
             <p className={`${urbanist.className} font-semibold text-xl sm:text-2xl md:text-4xl text-black`}>Step Into a Life</p>
-            <p className={`${urbanist.className} font-extrabold text-4xl sm:text-6xl md:text-8xl text-black`}>ROOOTED</p>
+            <p className={`${urbanist.className} font-extrabold text-4xl sm:text-6xl md:text-8xl text-black`}>ROOTED</p>
             <p className={`${urbanist.className} font-semibold text-xl sm:text-2xl md:text-4xl text-black`}>In God&apos;s Word.</p>
           </div>
           <p className={`${urbanist.className} h-[100px] w-3/4 md:w-[350px] text-center flex flex-col items-center justify-center lg:hidden font-extrabold text-xl sm:text-2xl md:text-4xl text-black`}>Step Into a Life ROOTED in God&apos;s Word</p>
